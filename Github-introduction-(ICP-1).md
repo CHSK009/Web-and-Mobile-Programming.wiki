@@ -45,8 +45,8 @@ I have performed fork operation on one of the repository and now that repository
 
 ## 9.Create an issue and describe your pull request 
 
+## Creating an issue about what we have done in pull request
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/8.PNG)
-
 
 ## 10.Sync both local repositories with the source and documentation folders with the remote repository
 
