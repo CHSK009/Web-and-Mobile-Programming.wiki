@@ -36,6 +36,20 @@ I have performed fork operation on one of the repository and now that repository
 
 ## 8.Create a branch for your repo and make a pull request
 
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/6.PNG)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/5.PNG)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/7.PNG)
+
 ## 9.Create an issue and describe your pull request 
 
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/8.PNG)
+
+
 ## 10.Sync both local repositories with the source and documentation folders with the remote repository
+
+we can observe that both Source and Documentation folders in both local and remote repositories are in sync.
+
+## Source:
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/9.png)
+## Documentation:
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/10.png)
