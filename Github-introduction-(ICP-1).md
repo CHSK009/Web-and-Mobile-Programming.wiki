@@ -36,8 +36,11 @@ I have performed fork operation on one of the repository and now that repository
 
 ## 8.Create a branch for your repo and make a pull request
 
+## creating a branch
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/6.PNG)
+## making a pull request
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/5.PNG)
+## Updating it to the master
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/7.PNG)
 
 ## 9.Create an issue and describe your pull request 
