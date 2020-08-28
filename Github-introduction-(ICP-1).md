@@ -2,7 +2,7 @@
 
 ## 1.Show that you have WebStorm installed on your machine
 
-
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/11.png)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Documentation/Screenshot%20(7).png)
 
 ## 2.Create a GitHubaccount. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub  
