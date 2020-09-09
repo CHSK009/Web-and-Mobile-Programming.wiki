@@ -23,6 +23,6 @@ Then i have compared our choice which can be obtained by using getElementById fu
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RPS.js-2.png?raw=true)
 
 ## Output
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RPS lost.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RP draw.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RPS win.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RPS%20lost.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RPS%20draw.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RPS%20win.png?raw=true)
