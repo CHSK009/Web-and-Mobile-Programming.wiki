@@ -48,7 +48,7 @@ Then i have compared our choice which can be obtained by using getElementById fu
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RWD-1.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RWD-2.png?raw=true)
 
-##Output
+## Output
 
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RWD1.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%203/Documentation/RWD2.png?raw=true)
