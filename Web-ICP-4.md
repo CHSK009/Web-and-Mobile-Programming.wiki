@@ -17,7 +17,7 @@
 * Undo function is used to change the background image to none when the mouse is removed from preview image and change the text to default when the mouse 
   is removed from preview image.
 
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/1.h.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/1.ht.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/1.c.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/1.j.png?raw=true)
 
