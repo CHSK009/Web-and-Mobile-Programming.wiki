@@ -44,5 +44,14 @@
 * The operation to enter a GitHub username into search bar and press enter. Then using the GET request we will fetch user information such as name, ID, 
   GitHub URL, number of repositories, followers,following and Location and then we will store the response and finally we will display the details.
 
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/1.h.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/1.h.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.1.h.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.2.h.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.1.c.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.2.c.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.j.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.s.png?raw=true)
+
+## Output
+
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%204/Documentation/2.output.png?raw=true)
