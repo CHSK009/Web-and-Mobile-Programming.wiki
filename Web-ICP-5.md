@@ -22,6 +22,13 @@ We have to develop a basic countdown timer application using Angular (not Angula
   behavior of the application. It contains functions for the operations performed in the application such as: savetimer, savetodo, removetodo, 
   toogletodocomplete, getcountdown.
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todoshtml1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todoshtml1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todoshtml1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todoshtml1.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todoshtml2.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todoscss1.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todoscss2.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/specs.ts.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todosts1.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todosts2.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/todosts3.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/apphtml.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/appmodule.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%205/Documentation/output.png?raw=true)
