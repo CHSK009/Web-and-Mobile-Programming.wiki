@@ -39,10 +39,15 @@
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/be.ts2.png?raw=true)
 
 # Output
-
+## output page
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/output.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/output1.png?raw=true)
+## giving books information
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/output-create.png?raw=true)
+## book details
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/output-details.png?raw=true)
+## book editing
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/output-edit.png?raw=true)
+## total books in home page
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/output1.png?raw=true)
+## storage
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/ICP%207/Documentation/storage.png?raw=true)
