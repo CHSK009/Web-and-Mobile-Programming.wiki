@@ -30,6 +30,28 @@ e. When clicked on 'LOGOUT' button, the screen should navigate to login screen
   will be decremented each time when the user enters invalid credentials.
 * I have initialized a flag which toggles when valid credentials are entered through the login screen and when the flag toggles the welcome page can be 
   seen.
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/android_manifest.xml.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/mainactivity1.java.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/mainactivity2.java.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/mainactivity1.java.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/Homepage.java.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/activitymain.xml.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/activitymain.xml1.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/activity_home_page.xml.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/actionbar.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/dashboard.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/styles.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/colors.png?raw=true)
+
+## Output
+
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/output.png?raw=true)
+### entering credentials
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/entering%20credentials.png?raw=true)
+### Attempts remaining
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/attempts1.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/attempts0.png?raw=true)
+### logout screen
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/outpurlogin.png?raw=true)
+### APK
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP1/Documentation/output3.PNG?raw=true)
+
