@@ -54,7 +54,7 @@
 ## Order page with details
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP%202/Documentation/output_order1.png?raw=true)
 ## Email
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP%202/Documentation/output_email.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP%202/Documentation/output_mail.png?raw=true)
 ## Summary
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP%202/Documentation/output_summary.png?raw=true)
 
