@@ -28,7 +28,7 @@ c. Reference: https://developers.google.com/maps/documentation/android-api/curre
 * When the user clicks on capture a photo then he will redirected to the below page.
 * I have changed the ACTION_IMAGE_CAPTURE function so that when the user clicks on the camera button then the camera app will be opened and we can 
   capture the image. And also the captured image is displayed below the camera button.
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP%204/Documentation/camera.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP%204/Documentation/camerajava.png?raw=true)
 * When the user clicks on Record Audio button then he will redirected to the below page.
 * There are four options available on the screen: start a recording, stop a recording, play a recording and stop play.
 * When the users clicks on start recording then we need to allow the microphone to record the audio by giving the permission.
