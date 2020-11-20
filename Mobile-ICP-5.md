@@ -61,12 +61,42 @@
   need to click on the save button to save the record to the database.
 * Then we can click on the search button to view the data saved to the database in the list view. When we click on the delete button the data will be 
   deleted from the database and nothing will be displayed in the List view.
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(204).png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(205).png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(206).png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(207).png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(208).png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(209).png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(210).png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(211).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(204).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(205).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(206).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(207).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(208).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(209).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(210).png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot%20(211).png?raw=true)
 
+# Firebase:
+1. Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
+2. Add  the following functionalities to the app:
+* Log out
+* Delete feature
+# Source Code:
+* Firebase is a service designed for real time collaborative applications. In this ICP we were asked to add either 'logout' or 'delete' feature to the 
+  application.
+* I have added Logout Feature to the application.
+* In the HomeActivity.java file I have added the functionality for Logout button. When we click on the logout button we will get redirected from home 
+  page to sign in page.
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/firebase/forgetpassword.png?raw=true)
