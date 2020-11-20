@@ -38,6 +38,8 @@
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/1.7.2.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/1.8.1.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/1.8.2.png?raw=true)
+* The below are the XML files for the EmployeeActicvity.java and EmployerActivity.java classes.
+* In the activity_Employer i have added the delete button and in the activity_employee xml file i have added update and delete buttons.
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/1.9xml.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/1.9.1.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/1.9.2.png?raw=true)
@@ -52,6 +54,13 @@
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/employer.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/employer1.png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/employer2.png?raw=true)
+* The below are the output screenshots of the application explaining the working of Employer Activity.
+* The home page of the application consists of Employee Activity and Employer Activity buttons. When we click on the Employer Activity button then it 
+  will get redirected to the Employer portal.
+* Here we need to fill in the details if we miss any of the fields then the data cannot be saved to the database. After filling all the fields then we 
+  need to click on the save button to save the record to the database.
+* Then we can click on the search button to view the data saved to the database in the list view. When we click on the delete button the data will be 
+  deleted from the database and nothing will be displayed in the List view.
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(204).png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(205).png?raw=true)
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP5/Documentation/sqlite/Screenshot(206).png?raw=true)
