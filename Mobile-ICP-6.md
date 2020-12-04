@@ -9,10 +9,19 @@ The below is the source code for the application where I have used the source co
 
 In the below AndroidManifest.xml file I have added the permission to record the audio which is used for the microphone.
 ![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java1.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java2.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/java3.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/manifest.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/mainxml.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/mainxml1.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/actionbar.png?raw=true)
+
+# Output
+
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/7.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/output.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/2.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/3.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/4.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/5.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/6.png?raw=true)
