@@ -18,10 +18,10 @@ In the below AndroidManifest.xml file I have added the permission to record the 
 
 # Output
 
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/7.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/output.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/2.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/3.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/4.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/5.png?raw=true)
-![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/6.png?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/7.PNG?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/output.PNG?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/2.PNG?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/3.PNG?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/4.PNG?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/5.PNG?raw=true)
+![](https://github.com/CHSK009/Web-and-Mobile-Programming/blob/master/Mobile%20ICP6/Documentation/6.PNG?raw=true)
